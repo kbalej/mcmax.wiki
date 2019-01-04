@@ -57,25 +57,16 @@
        * source:"",
        * lookup:"",
        * masterLookup:"",
-       * lookupFields:"",  collectionJsonField    xElementJsonField, n pairs, -> completeLookupField
+       * lookupFields:"", collectionJsonField xElementJsonField n pairs -> completeLookupField
        * modelPath:"",
        * specific:""
 * lookups: {           dynamic
-	            columns: {
-	                name: "columns",
-	                masterLookup: "tables",   // level 2 only
-	                masterID: null,           // level 2 only
-	                masterName: null,         // level 2 only
-	                getParameters: "columns|name|sequence|",
-	                collection: [{}],
-	                load: function () {
-	                    if (typeof this.masterID !== "undefined" && this.masterID !== null) {
-	                            $http.get($scope.apiEndpoint + '/api/X/' + this.getParameters + this.masterID.substring(vl, vl + 37)).then
-	                                (function (response) {
-	                                    $scope.x_o.lookups["columns"].collection = JSON.parse(response.data);
-	                                }, function (err) {
-	                                    $scope.x_o.lookups.columns.collection = [{}];
-	                                });
-	                   } else {
-	                        $scope.x_o.lookups.columns.collection = [{}];
-                   }
+      * name: {
+         * name: "columns",
+         * masterLookup: "tables",   // level 2 only
+         * masterID: null,           // level 2 only
+         * masterName: null,         // level 2 only
+         * getParameters: "columns|name|sequence|",
+         * collection: [{}],
+         * load: function () 
+ 	 
