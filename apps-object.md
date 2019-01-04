@@ -1,10 +1,10 @@
 # x_o = {
-* name: "KB",
+* name: "",   module, eg VS
 * forms: {
    * name: {
        * name: "",
-       * parent: "",           -- name
-       * orderBy: "",          -- name or sequence
+       * parent: "",       name
+       * orderBy: "",      sequence or any field /column in infoJSON
        * tablesID: "",
        * tablesName: "",
        * rowspPage: 20,
