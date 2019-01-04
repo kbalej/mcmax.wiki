@@ -1,28 +1,30 @@
-   $scope.x_o = {
-         name: "KB",
-         forms: {
-             <form1>: {
-                   name: "",
-                   parent: "",            -- name
-                   orderBy: "",          -- name or sequence
-                   tablesID: "",
-                   tablesName: "",
-                   rowspPage: 20,
-                   search: true or false, !x_o.forms[x_form].search    ng-hide()
-                   subForms: [],
-                   fieldsJSON,
-                   fieldsDate,
-                   fieldsCheckbox,
-                   fieldsMap,
-                   fieldsLookup,
-                   pages: {
-                        <name>: {
-                             name: "",     <type> + <description>
-                             type: "",       SEARCH, LIST, EDIT, VIEW
-                             description: "",
-                             calcFormula: ""                                                           if calculated fields/columns
-                             fields: {
-                                  <name>:{                                                                 column name with labelComplement for search
+# x_o = {
+* name: "KB",
+* forms: {
+   * aaa
+   * bbb
+   * <form1>: {
+         * name: "",
+         * parent: "",           -- name
+         * orderBy: "",          -- name or sequence
+         * tablesID: "",
+         * tablesName: "",
+         * rowspPage: 20,
+         * search: true or false, !x_o.forms[x_form].search    ng-hide()
+         * subForms: [],
+         * fieldsJSON,
+         * fieldsDate,
+         * fieldsCheckbox,
+         * fieldsMap,
+         * fieldsLookup,
+         *  pages: {
+                * <name>: {
+                       * name: "",          <type> + <description>
+                       * type: "",          SEARCH, LIST, EDIT, VIEW
+                       * description: "",
+                       * calcFormula: ""    if calculated fields/columns
+                       * fields: {
+                                  <name>:{       column name with labelComplement for search
 	                           columnsID:"<columnsID>",
 	                           validation:"fieldError" or "",                            class style, system defined property
 	                           labelComplement:"<labelComplement>",    for search
