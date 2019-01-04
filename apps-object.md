@@ -60,13 +60,13 @@
        * lookupFields:"", collectionJsonField xElementJsonField n pairs -> completeLookupField
        * modelPath:"",
        * specific:""
-* lookups: {           dynamic
-      * name: {
-         * name: "columns",
-         * masterLookup: "tables",   // level 2 only
-         * masterID: null,           // level 2 only
-         * masterName: null,         // level 2 only
-         * getParameters: "columns|name|sequence|",
-         * collection: [{}],
-         * load: function () 
+* lookups: { dynamic
+    * name: {
+       * name: "columns",
+       * masterLookup: "tables",   // level 2 only
+       * masterID: null,           // level 2 only
+       * masterName: null,         // level 2 only
+       * getParameters: "",
+       * collection: [{}],
+       * load: function () 
  	 
