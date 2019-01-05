@@ -4,7 +4,7 @@ uses master and collection of related detail items, such as invoice details (chi
 
 master - detail relationship
 
-generic doc template (doc) - specific form template (form) - real documents, eg inv123 which is saved
+generic doc template (doc) - specific form template (form) - real documents, eg inv123
 
 javascript browser redirect to page inv123 for display
 
