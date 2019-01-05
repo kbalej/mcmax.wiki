@@ -1,1 +1,1 @@
-travail de fin d'études de Max Balej à l'école de commerce de Martigny, pour juillet 2019
+travail de fin d'études de Max Balej pour l'école de commerce de Martigny, juillet 2019
