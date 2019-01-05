@@ -1,4 +1,4 @@
-# your Apps Factory
+# McMax.biz Apps Factory
 * CRUD operations and reporting
 * LEGO style assembly of single page apps
 * for AGILE deployment of complex solutions
