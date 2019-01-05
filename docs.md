@@ -4,7 +4,9 @@ uses master and collection of related child items, such as invoice details (chil
 
 master/parent - child relationship
 
-generic doc template - specific form template - real documents
+generic doc template (doc) - specific form template (form) - real documents, eg inv123
+
+
 
 
 
