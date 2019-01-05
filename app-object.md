@@ -15,7 +15,7 @@ x_o = {
        * fieldsCheckbox,
        * fieldsMap,
        * fieldsLookup,
-       * docID
+       * docCreated: true, eg doc/inv+ID
        *  pages: {
              * name: {
                 * name:,          type + description
