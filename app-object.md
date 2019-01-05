@@ -1,3 +1,5 @@
+main parameters for app execution are stored in x_o 
+
 x_o = {
 * name: "",   module, eg VS
 * forms: {
