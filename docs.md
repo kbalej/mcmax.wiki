@@ -8,9 +8,9 @@ generic doc template (doc) - specific form template (form) - real documents, eg 
 
 javascript browser redirect to page inv123 for display
 
-save inv123 for inv item: form inv, doc/<form><unique identifier>: edited html + css and data object / model with real data
+save inv123 for inv item: form inv, doc/form-unique identifier: edited html + css and data object / model with real data
 
-save specfic form template to doc/<form> for editing html + css
+save specfic form template to doc/form for editing html + css
 
 
 
