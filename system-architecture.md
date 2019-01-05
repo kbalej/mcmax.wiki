@@ -4,3 +4,13 @@
 ### back end
 * node javascript
 * on cloud server
+    * index
+    * server
+    * router
+    * buildFE
+    * buildModel
+    * completeModel
+    * requestHandlers
+    * sql
+    * sqlmy
+    * sqlmongo
