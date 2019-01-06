@@ -5,6 +5,6 @@
 * docs / masteTable undefined: create form template, header fields, list fields for manual editing
 * create model with real data, set up docs / reports / ID of xElement
 * node doc(table, ID, lookup value), return html name for redirection
-* link details with lookup field xElement
+* link details with no masterID and lookup field xElement value
 * redirect for display
 
