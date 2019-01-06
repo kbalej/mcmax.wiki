@@ -5,4 +5,5 @@
 * docs / masteTable undefined: create form template, header fields, list fields for manual editing
 * create model with real data, set up docs / reports / ID of xElement
 * node doc(table, ID), return html name for redirection
+* redirect for display
 
