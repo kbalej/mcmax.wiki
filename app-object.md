@@ -17,8 +17,6 @@ x_o = {
        * fieldsCheckbox,
        * fieldsMap,
        * fieldsLookup,
-       * html for doc form template, 
-       * css  for doc form template,
        *  pages: {
              * name: {
                 * name:,          type + description
