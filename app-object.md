@@ -17,7 +17,6 @@ x_o = {
        * fieldsCheckbox,
        * fieldsMap,
        * fieldsLookup,
-       * docCreated: true, eg doc/inv+ID,
        * html for doc form template, 
        * css  for doc form template,
        *  pages: {
