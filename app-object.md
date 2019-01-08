@@ -11,8 +11,8 @@ x_o = {
        * tablesName:,
        * rowspPage: 20,
        * search: true or false, !x_o.forms[x_form].search    ng-hide()
-       * html:, doc
-       * css:, doc
+       * html:, doc specific template
+       * css:, doc specific template
        * subForms: [],
        * fieldsJSON,
        * fieldsDate,
