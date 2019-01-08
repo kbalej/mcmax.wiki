@@ -1,4 +1,4 @@
-built for the selected item of the current form, master
+associated with master form with 1 child
 
 uses master and collection of related detail items, such as invoice details (children) for selected invoice (parent)
 
