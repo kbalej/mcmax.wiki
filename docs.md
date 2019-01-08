@@ -1,4 +1,4 @@
-associated with master form with 1 child
+associated with master form with 1 sublevel / child
 
 uses master and collection of related detail items, such as invoice details (children) for selected invoice (parent)
 
