@@ -25,9 +25,11 @@ x_o = {
                 * type:,          SEARCH, LIST, EDIT, VIEW
                 * description:,
                 * calcFormula:    if calculated fields/columns
-                * x:; eg date, LISTgraph
+                * x:, eg date, LISTgraph
                 * xMonthPerYear: true, LISTgraph
-                * y:; eg cost, LISTgraph, 
+                * y:, eg cost, LISTgraph, 
+                * image: field, LISTcarousel,
+                * inlineEdit: false, LIST,
                 * fields: {
                      * name:{
                          * name:, column name with labelComplement for search
