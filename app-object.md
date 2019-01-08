@@ -11,6 +11,8 @@ x_o = {
        * tablesName:,
        * rowspPage: 20,
        * search: true or false, !x_o.forms[x_form].search    ng-hide()
+       * html:, doc
+       * css:, doc
        * subForms: [],
        * fieldsJSON,
        * fieldsDate,
@@ -23,6 +25,9 @@ x_o = {
                 * type:,          SEARCH, LIST, EDIT, VIEW
                 * description:,
                 * calcFormula:    if calculated fields/columns
+                * x:; eg date, graph
+                * xMonthPerYear: true;
+                * y:; eg cost, graph
                 * fields: {
                      * name:{
                          * name:, column name with labelComplement for search
