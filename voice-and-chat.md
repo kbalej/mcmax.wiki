@@ -1,1 +1,0 @@
-for direct communication between app users
