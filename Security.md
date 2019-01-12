@@ -1,5 +1,4 @@
-access: CRUD
+form level access rights - owner user other: CRUD true/false
+row level access rights
 
-owner user user
-
-user enterprise
+user enterprise for each row
