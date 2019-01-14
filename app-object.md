@@ -33,8 +33,8 @@ x_o = {
                 * image: field, LISTcarousel,
                 * inlineEdit: false, LIST,
                 * fields: {
-                     * name:{
-                         * name:, column name with labelComplement for search
+                     * name:{   column name with labelComplement for search
+                         * name:, 
                          * columnsID:,
                          * validation:"fieldError" or "",  class style, system defined property
                          * labelComplement:,    for search
