@@ -11,16 +11,16 @@ x_o = {
        * tablesName:,
        * rowspPage: 20,
        * search: true or false, !x_o.forms[x_form].search    ng-hide()
-       * htmlDoc:, doc specific template
-       * htmlPrint:, print list specific template
-       * htmlChart:, chart specific template
-       * subForms: [],
-       * fieldsJSON,
-       * fieldsDate,
-       * fieldsAuto,
-       * fieldsCheckbox,
-       * fieldsMap,
-       * fieldsLookup,
+       * htmlDoc:, doc specific template, auto
+       * htmlPrint:, print list specific template, auto
+       * htmlChart:, chart specific template, auto
+       * subForms: [], auto
+       * fieldsJSON, auto
+       * fieldsDate, auto
+       * fieldsAuto, auto
+       * fieldsCheckbox, auto
+       * fieldsMap, auto
+       * fieldsLookup, auto
        *  pages: {
              * name: {
                 * name:,          type + description
