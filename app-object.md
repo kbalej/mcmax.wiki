@@ -62,6 +62,7 @@ x_o = {
        * hideIf:,
        * excluded:,
        * default:,
+       * totalNumber; true, in LIST, DOC
        * calcNumber: false,
        * autoNumber: false,
        * min: 9,
