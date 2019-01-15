@@ -30,9 +30,9 @@ x_o = {
                 * print: true,
                 * export: true,
                 * chart: true,
-                   * x:, eg date, LISTgraph
-                   * xMonthPerYear: true, LISTgraph
-                   * y:, eg cost, LISTgraph, 
+                   * x:, eg date
+                   * xMonthPerYear: true,
+                   * y:"", eg cost 
                 * calcFormula:    if calculated fields/columns, LIST
                 * inlineEdit: false, LIST,
                 * image: field, CAROUSEL,
