@@ -26,12 +26,16 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, EDIT, VIEW
                 * description:,
-                * calcFormula:    if calculated fields/columns
-                * x:, eg date, LISTgraph
-                * xMonthPerYear: true, LISTgraph
-                * y:, eg cost, LISTgraph, 
-                * image: field, LISTcarousel,
+                * print: true,
+                * export: true,
+                * chart: true,
+                   * x:, eg date, LISTgraph
+                   * xMonthPerYear: true, LISTgraph
+                   * y:, eg cost, LISTgraph, 
+                * doc:
+                * calcFormula:    if calculated fields/columns, LIST
                 * inlineEdit: false, LIST,
+                * image: field, CAROUSEL,
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
