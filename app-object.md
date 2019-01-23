@@ -13,7 +13,6 @@ x_o = {
        * search: true or false, !x_o.forms[x_form].search    ng-hide()
        * htmlDoc:, doc specific template, auto
        * htmlPrint:, print list specific template, auto
-       * htmlChart:, chart specific template, auto
        * subForms: [], auto
        * fieldsJSON, auto
        * fieldsDate, auto
@@ -26,13 +25,9 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, EDIT, VIEW
                 * description:,
-                * doc: true,
                 * print: true,
                 * export: true,
                 * chart: true,
-                   * x:, eg date
-                   * xMonthPerYear: true,
-                   * y:"", eg cost 
                 * calcFormula:    if calculated fields/columns, LIST
                 * inlineEdit: false, LIST,
                 * image: field, CAROUSEL,
