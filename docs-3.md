@@ -5,5 +5,9 @@ d_m
   * r {} object of master ref tables with array of sorted columns
   * i [] of sorted child columns
   * ig {[]} object of grand children with array of sorted columns
+  * xMaster infoJSON 
+  * sql commands to update and select 1.child 2. all ref tables 3. all grand children tables
+  * sqlS sequence of ref tables
+  * sqlG sequence of grand children tables
 
 
