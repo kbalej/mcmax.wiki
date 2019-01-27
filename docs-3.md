@@ -8,6 +8,7 @@ d_m
   * form x_form
   * xMaster infoJSON 
   * masterID
+  * childTotalFields
   * sql commands to update and select 1.child 2. all ref tables 3. all grand children tables
   * sqlS sequence of ref tables
   * sqlG sequence of grand children tables
