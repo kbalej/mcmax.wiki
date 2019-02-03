@@ -1,9 +1,9 @@
-* ID - unique key
-* parentID - 3D - index
-* masterID - 2D - index
+* ID - unique key - fast SQL
+* parentID - 3D - index - fast SQL
+* masterID - 2D - index - fast SQL
 * TS - multiuser 
-* user
-* sequence  - index
-* name - index
-* date - index
-* infoJSON - flexibility
+* user - access control
+* sequence  - index - fast SQL
+* name - index - fast SQL
+* date - index - fast SQL
+* infoJSON - mongo flexibility
