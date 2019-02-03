@@ -2,7 +2,7 @@
 * single html file with css and angular javascript
 * browser on local PC
 ### back end
-* node javascript on local PC or as cloud web service
+* node js on local PC or as cloud web service
 * node js files
     * index
     * server
