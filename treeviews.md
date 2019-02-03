@@ -1,5 +1,5 @@
 * LISTTREE page
-* SELECT tree
+* SELECT input
 
 * Data model []{}
 * Helper objects {}
