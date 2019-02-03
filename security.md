@@ -2,8 +2,8 @@
 * row level access rights - owner, other: CRUD true/false
 * user column for each table row
 
-architect: KB
-admin: module eg VS
-superu: all forms write
-user: write per form
-guest: read per form
+* architect: KB
+* admin: module eg VS
+* superu: all forms write
+* user: write per form
+* guest: read per form
