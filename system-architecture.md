@@ -3,7 +3,7 @@
 * browser on local PC
 ### back end
 * node javascript on local PC or as cloud web service
-* on cloud server
+* js files on cloud server
     * index
     * server
     * router
