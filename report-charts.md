@@ -1,1 +1,1 @@
-x
+set up data model for canvasJS
