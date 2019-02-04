@@ -3,15 +3,13 @@
 ---
 * Data model []{}
     * xList [< sorted table row objects>]    use ID, parentID, infoJSON.value, sequence
-    * xTree [ sorted <row object with node of sorted subrow objects with node… >]
-    * xTree1 { ID: { properties}},…]
+    * xTree { ID: { properties}},…]
         * sequence:  # in xList
         * display:  name shown in tree
         * level:  starting with 0 = top -> class
         * status: collapsed or expanded (true)  -> class
         * image: <space> + - for close and no children, can be expanded, can be collapsed
         * numberChildren: 0=end Leaf
-        * topLevelSequence:  # in xTree
         * show:  true /false 0
 * methods
     * Ng-click on button to expand or collapse (item.ID as parameter) -> update xTree1, loop thru xTree to update parent and child node
