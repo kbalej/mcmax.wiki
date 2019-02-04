@@ -7,8 +7,7 @@
         * sequence:  # in xList
         * display:  name shown in tree
         * level:  starting with 0 = top
-        * status: collapsed=false,  expanded=true
-        * image: " ", "+", "-" / end leaf, can be expanded, can be collapsed
+        * status: " ", "+", "-" / end leaf, can be expanded, can be collapsed
         * numberChildren: 0=end Leaf
         * show:  true /false 0
 * methods
