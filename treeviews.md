@@ -12,7 +12,9 @@
         * numberChildren: 0=end Leaf
         * show:  true /false 0
 * methods
-    * Ng-click on button to expand or collapse (item.ID as parameter) -> update xTree1, loop thru xTree to update parent and child node
+    * treeCollapse show top level only
+    * treeExpand show all
+    * treeClick collapse or expand depending on status
     * Drag and drop
 * Css classes, none
 * Html structrure, table
