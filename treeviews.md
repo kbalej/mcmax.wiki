@@ -15,6 +15,6 @@
     * treeCollapse show top level only
     * treeExpand show all
     * treeClick collapse or expand depending on status
-    * Drag and drop
+    * drag and drop 3D, shared with LIST-2D
 * Css classes, none
 * Html structrure, table
