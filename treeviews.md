@@ -2,7 +2,7 @@
 * SELECT input
 ---
 * Data model []{}
-    * xList [< sorted table row objects>]    use ID, parentID, infoJSON.value, sequence
+    * xList [< sorted table row objects>]    use ID, parentID, sequence, infoJSON.value
     * xTree { ID: { properties}},…]
         * sequence:  # in xList
         * display:  name shown in tree
