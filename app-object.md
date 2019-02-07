@@ -23,7 +23,7 @@ x_o = {
        *  pages: {
              * name: {
                 * name:,          type + description
-                * type:,          SEARCH, LIST, EDIT, VIEW
+                * type:,          SEARCH, LIST, TREE, EDIT, VIEW
                 * description:,
                 * print: true,
                 * export: true,
@@ -78,6 +78,10 @@ x_o = {
        * masterID:, level 2 only
        * masterName:, level 2 only
        * getParameters:,
-       * collection: [{}],
-       * load: function () 
+       * collection: [],
+       * tree: [],
+       * tree1: [],   filtered
+       * load: function  
+       * select : function (id) 
+
  	 
