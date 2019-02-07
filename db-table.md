@@ -16,8 +16,11 @@
 * columns
 * users
 -----
+
  CREATE NONCLUSTERED INDEX [idx_KB_users_masterID] ON [dbo].[KB_users] ( [masterID] ASC )WITH (STATISTICS_NORECOMPUTE = OFF, DROP_EXISTING = OFF, ONLINE = OFF) ON [PRIMARY]
+
 -----
+
  CREATE TABLE [dbo].[KB_users](
 	[ID] [uniqueidentifier] NOT NULL,
 	[masterID] [nvarchar](50) NULL,
