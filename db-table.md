@@ -28,7 +28,7 @@
 	[parentID] [nvarchar](150) NULL,     // can be concatenated 
 	[sequence] [int] NULL,
 	[ts] [timestamp] NULL,
-	[user] [uniqueidentifier] NULL,
+	uid [nvarchar](50) NULL,
 	[name]  AS (json_value([infoJSON],'$.name')),
 	[date]  AS (json_value([infoJSON],'$.date')),
 	[infoJSON] [nvarchar](max) NULL,
