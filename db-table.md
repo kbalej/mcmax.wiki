@@ -2,7 +2,7 @@
 * parentID - 3D 
 * masterID - 2D - index - fast SQL
 * TS - multiuser 
-* user - access control
+* uid - access control
 * sequence
 * name - index - fast SQL
 * date - index - fast SQL
