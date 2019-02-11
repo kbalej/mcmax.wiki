@@ -25,7 +25,7 @@
  CREATE TABLE [dbo].[KB_users](
 	[ID] [uniqueidentifier] NOT NULL,
 	[masterID] [nvarchar](50) NULL,
-	[parentID] [nvarchar](150) NULL,     // can be concatenated 
+	[parentID] [nvarchar](500) NULL,     // can be concatenated 
 	[sequence] [int] NULL,
 	[ts] [timestamp] NULL,
 	uid [nvarchar](50) NULL,
