@@ -14,8 +14,6 @@ x_o = {
        * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
        * myOnly: true or false, see only rows with uid = current user  
        * masterIDempty: true or false, -> see only rows with empy masterID 
-       * htmlDoc:, doc specific template, auto
-       * htmlPrint:, print list specific template, auto
        * subForms: [], auto
        * fieldsJSON, auto
        * fieldsDate, auto
