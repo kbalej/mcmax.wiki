@@ -28,9 +28,9 @@ x_o = {
                 * description:,
                 * print: true,
                 * export: true,
-                * chart: true,
-                * calcFormula:    if calculated fields/columns, LIST
+                * calcFormula: calculated fields/columns, EDIT
                 * inlineEdit: false, LIST,
+                * chart: true,
                 * image: field, CAROUSEL,
                 * fields: {
                      * name:{   column name with labelComplement for search
