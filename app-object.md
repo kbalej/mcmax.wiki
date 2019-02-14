@@ -10,7 +10,10 @@ x_o = {
        * tablesID:,
        * tablesName:,
        * rowspPage: 20,
-       * search: true or false, !x_o.forms[x_form].search    ng-hide()
+       * search: true or false, show SEARCH button when LIST
+       * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
+       * myOnly: true or false, see only rows with uid = current user  
+       * masterIDempty: true or false, -> see only rows with empy masterID 
        * htmlDoc:, doc specific template, auto
        * htmlPrint:, print list specific template, auto
        * subForms: [], auto
