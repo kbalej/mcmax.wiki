@@ -7,6 +7,7 @@ userid
 * login
 * sloc
 * x_form
+* x_masterID
 * x_n
 * x_page
 * x_pageCt
