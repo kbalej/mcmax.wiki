@@ -1,6 +1,23 @@
-other parameters:
+other objects:
+ca
+userid
 
+* error
+* floc
+* login
+* sloc
 * x_form
+* x_n
 * x_page
+* x_pageCt
+* x_rowsMax
+* x_rowsPage
+* xElement
 * xList
-* eElement
+* xSearch
+* xSearchListTitle
+* xSearchSql
+* xTotal
+* xTree
+
+
