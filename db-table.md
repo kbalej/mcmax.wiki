@@ -1,12 +1,14 @@
 * ID - unique key - fast SQL
 * parentID - 3D 
 * masterID - 2D - index - fast SQL
-* TS - multiuser 
+* parentID - 3D
 * uid - access control
+* ts - multiuser 
 * sequence
 * name - index - fast SQL
 * date - index - fast SQL
-* infoJSON - flexibility
+* infoJSON - table flexible columns
+* treeJSON - structure
 -----
 * modules
 * forms
