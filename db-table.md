@@ -1,5 +1,4 @@
 * ID - unique key - fast SQL
-* parentID - 3D 
 * masterID - 2D - index - fast SQL
 * parentID - 3D
 * uid - access control
