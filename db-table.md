@@ -7,8 +7,8 @@
 * sequence
 * name - index - fast SQL
 * date - index - fast SQL
-* infoJSON - table flexible columns
-* treeJSON - structure
+* infoJSON - flexible table columns
+* treeJSON - object
 -----
 * modules
 * forms
