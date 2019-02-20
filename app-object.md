@@ -12,19 +12,19 @@ x_o = {
           * userOnly: true/false,,
           * masterEmpty: true/false
 * users: {
-          * name: {
-              * name:
-              * un,
-              * pwd,
-              * level:, architect, admin, superuser, user
-              * db:,    module
-              * access: {
-                   * form: {
-                        * form,
-                        * C: true/false          
-                        * R: true/false          
-                        * U: true/false          
-                        * D: true/false          
+       * name: {
+                * name:
+*               * un,
+*               * pwd,
+*               * level:, architect, admin, superuser, user
+*               * db:,    module
+*               * access: {
+*                    * form: {
+*                         * form,
+*                         * C: true/false          
+*                         * R: true/false          
+*                         * U: true/false          
+*                         * D: true/false          
 * forms: {
    * name: {
        * name:,
