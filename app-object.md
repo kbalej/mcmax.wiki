@@ -6,11 +6,11 @@ x_o = {
    * name: {
        * name:
        * vforms: {
-        * name:,
-        * tablesName:,
-        * firstPage:,
-        * userOnly,
-        * masterEmpty: true/false
+          * name:,
+          * tablesName:,
+          * firstPage:,
+          * userOnly,
+          * masterEmpty: true/false
         
 * forms: {
    * name: {
