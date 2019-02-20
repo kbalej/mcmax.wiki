@@ -15,10 +15,10 @@ x_o = {
    * name: {
        * name: {
           * name:,
-          * tablesName:,
-          * firstPage:,
-          * userOnly: true/false,,
-          * masterEmpty: true/false
+          * un:,
+          * pwd:,
+          * level:, architect, admin, superuser, user
+          * db:,
 * users: {
           * name: {
                 * name:
