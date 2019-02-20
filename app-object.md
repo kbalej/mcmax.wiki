@@ -9,8 +9,8 @@ x_o = {
           * name:,
           * tablesName:,
           * firstPage:,
-          * userOnly,
-          * masterEmpty: true/false
+          * userOnly: true/false,,
+          * masterEmpty: true/false,
         
 * forms: {
    * name: {
