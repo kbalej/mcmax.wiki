@@ -19,11 +19,12 @@ x_o = {
         * level:, architect, admin, superuser, user
         * db:,    module
         * access: {
-            * form,
-            * C: true/false          
-            * R: true/false          
-            * U: true/false          
-            * D: true/false          
+            form: {
+                * form,
+                * C: true/false          
+                * R: true/false          
+                * U: true/false          
+                * D: true/false          
 * forms: {
    * name: {
        * name:,
