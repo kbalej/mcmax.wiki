@@ -11,10 +11,9 @@ x_o = {
           * firstPage:,
           * userOnly: true/false,,
           * masterEmpty: true/false
-* diagrams: {
+* users: {
    * name: {
-       * name:
-       * vforms: {
+       * name: {
           * name:,
           * tablesName:,
           * firstPage:,
