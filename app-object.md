@@ -21,6 +21,10 @@ x_o = {
           * db:,
           * access: {
               * form: {
+                   * name:,
+                   * tablesName:,
+                   * firstPage:,
+                   * userOnly: true/false,,
                       * form,
                       * C: true/false          
                       * R: true/false          
