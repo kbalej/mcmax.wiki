@@ -7,7 +7,7 @@ x_o = {
        * name:
        * vforms: {
           * name:,
-          * tablesName:,
+          * table:,
           * firstPage:,
           * userOnly: true/false,,
           * masterEmpty: true/false
