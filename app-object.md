@@ -2,7 +2,7 @@ main parameters for app execution are stored in x_o
 
 x_o = {
 * name: "",   module, eg VS
-* diagrams {
+* diagrams: {
    * name: {
        * name:
        * vforms: {
@@ -11,7 +11,19 @@ x_o = {
           * firstPage:,
           * userOnly: true/false,,
           * masterEmpty: true/false,
-        
+* users: {
+   * name: {
+        * name:
+        * un,
+        * pwd,
+        * level:, architect, admin, superuser, user
+        * db:,    module
+        * access: {
+            * form,
+            * C: true/false          
+            * R: true/false          
+            * U: true/false          
+            * D: true/false          
 * forms: {
    * name: {
        * name:,
