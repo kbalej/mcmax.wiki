@@ -12,7 +12,7 @@ x_o = {
           * userOnly: true/false,,
           * masterEmpty: true/false
 * users: {
-        * name: {
+          * name: {
               * name:
               * un,
               * pwd,
