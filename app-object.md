@@ -34,7 +34,6 @@ x_o = {
        * tablesID:,
        * tablesName:,
        * rowspPage: 20,
-       * search: true or false, show SEARCH button when LIST
        * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
        * myOnly: true or false, see only rows for current user, uid = current user  
        * masterIDempty: true or false, -> see orphaned rows only, with empy masterID 
