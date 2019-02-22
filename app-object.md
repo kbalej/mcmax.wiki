@@ -36,6 +36,7 @@ x_o = {
        * tablesName:,
        * userOnly:,
        * masterEmpty:,
+       * ignoreMaster:,
        * userReservedUpdate:,
        * userReservedDelete:,
        * rowspPage: 20,
