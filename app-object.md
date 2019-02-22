@@ -1,6 +1,7 @@
 main parameters for app execution are stored in x_o 
 
 x_o = {
+* ID: "", 
 * name: "",   module, eg VS
 * diagrams: {
    * name: {
@@ -33,6 +34,10 @@ x_o = {
        * orderBy:,      sequence or any field /column in infoJSON
        * tablesID:,
        * tablesName:,
+       * userOnly:,
+       * masterEmpty:,
+       * userReservedUpdate:,
+       * userReservedDelete:,
        * rowspPage: 20,
        * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
        * myOnly: true or false, see only rows for current user, uid = current user  
