@@ -9,9 +9,12 @@ x_o = {
        * vforms: {
           * name:,
           * table:,
-          * firstPage:,
-          * userOnly: true/false,,
-          * masterEmpty: true/false
+          * orderBy:,
+          * userOnly:,
+          * masterEmpty:,
+          * ignoreMaster:,
+          * userReservedUpdate:,
+          * userReservedDelete:,
 * users: {
    * name: {
        * name: {
