@@ -76,7 +76,10 @@ x_o = {
         * name:,
         * parent:,
         * orderBy:,
-        * id, module name
+        * db,  = module name
+        * calcFormula,  for EDIT
+        * uniqueColumns, name(s) of columns to be unique, for validation
+        * dbtc,
         * columns []  IDs
         * },
 * columns: {
