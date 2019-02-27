@@ -74,9 +74,9 @@ x_o = {
 * tables {
     * ID : {
         * name:,
-        * parent:,
+        * parent:,   free, unverified text, defined by table structure - parentID
         * orderBy:,
-        * db,  = module name
+        * db,  = module name, defined by table structure - masterID = module ID
         * calcFormula,  for EDIT
         * uniqueColumns, name(s) of columns to be unique, for validation
         * dbtc,
