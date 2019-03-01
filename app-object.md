@@ -58,9 +58,9 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, TREE, EDIT, VIEW
                 * description:,
-                * calcFormula: calculated fields/columns, EDIT
-                * chart: true,
-                * image: field, for CAROUSEL,
+                * calcFormula: for calculated fields/columns, EDIT
+                * chart: true, LIST
+                * image: field, for CAROUSEL, LIST
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
