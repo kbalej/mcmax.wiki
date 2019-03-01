@@ -39,6 +39,7 @@ x_o = {
                    * D: true/false
 * forms: {
    * name: {
+       * ID:,   in forms table
        * name:,
        * parent:,       name
        * orderBy:,      sequence or any field /column in infoJSON
