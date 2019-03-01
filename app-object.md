@@ -66,15 +66,16 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, TREE, EDIT, VIEW
                 * description:,
-                * graph: true, LIST
+                * graph: true, button after + displayed, LIST
                 * image: field, for CAROUSEL, LIST
+                * copyTotal: true, button after + displayed, LIST
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
                          * columnsID:,
                          * labelComplement:,    SEARCH
-                         * comparisonType:      SEARCH
-                         * validation:"fieldError" or "",  class style, system defined property
+                         * comparisonType:,     SEARCH
+                         * validation:"fieldError" or "",  class style, auto
 * tables {
     * ID : {
         * name:,
