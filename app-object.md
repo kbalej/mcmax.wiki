@@ -76,7 +76,7 @@ x_o = {
         * db,  = module name, defined by table structure - masterID = module ID
         * calcFormula,  for EDIT page - automatic calculation of calculated fields/columns
         * uniqueColumns, name(s) of columns to be unique, for validation
-        * dbtc,
+        * dbtc, date when db table created
         * columns []  IDs
         * },
 * columns: {
