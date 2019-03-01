@@ -65,9 +65,9 @@ x_o = {
                      * name:{   column name with labelComplement for search
                          * name:, 
                          * columnsID:,
+                         * labelComplement:,    SEARCH
+                         * comparisonType:      SEARCH
                          * validation:"fieldError" or "",  class style, system defined property
-                         * labelComplement:,    for search
-                         * comparisonType:      for search
 * tables {
     * ID : {
         * name:,
