@@ -3,6 +3,7 @@ main parameters for app execution are stored in x_o
 x_o = {
 * ID: "", 
 * name: "",   module, eg VS
+* roles:,  eg admin, operator… for access rights
 * diagrams: {
    * name: {
        * name:
@@ -24,7 +25,6 @@ x_o = {
           * pwd:,
           * level:, architect, admin, superuser, user
           * db:,
-          * roles:,  eg admin, operator...
           * accessRights: {
               * name: {
                    * name:,    form
