@@ -68,7 +68,7 @@ x_o = {
                 * description:,
                 * graph: true, button after + displayed, LIST
                 * image: field, for CAROUSEL, LIST
-                * copyTotal: true, button after + displayed, LIST
+                * copyTotal: from-field to-field, button after + displayed, LIST
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
