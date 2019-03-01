@@ -11,12 +11,16 @@ x_o = {
           * name:,
           * table:,
           * orderBy:,
+          * createSEARCH:,
+          * detachSubLevel:,
+          * filterForm:, free text, sql where condition
           * userOnly:,
           * masterEmpty:,
           * ignoreMaster:,
           * userReservedUpdate:,
           * userReservedDelete:,
-          * createSEARCH:,
+          * startupForm:,
+          * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
 * users: {
    * name: {
        * name: {
@@ -40,15 +44,16 @@ x_o = {
        * orderBy:,      sequence or any field /column in infoJSON
        * tablesID:,
        * tablesName:,
-       * userOnly:,
-       * masterEmpty:,
+       * rowspPage: 20,
+       * detachSubLevel:,
+       * filterForm:, free text, sql where condition
+       * userOnly:, see only rows for current user, uid = current user
+       * masterEmpty:, see orphaned rows only, with empy masterID
        * ignoreMaster:,
        * userReservedUpdate:,
        * userReservedDelete:,
-       * rowspPage: 20,
+       * startupForm:,
        * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
-       * myOnly: true or false, see only rows for current user, uid = current user  
-       * masterIDempty: true or false, -> see orphaned rows only, with empy masterID 
        * subForms: [], auto
        * fieldsJSON, auto
        * fieldsDate, auto
