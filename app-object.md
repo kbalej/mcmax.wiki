@@ -66,7 +66,7 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, TREE, EDIT, VIEW
                 * description:,
-                * chart: true, LIST
+                * graph: true, LIST
                 * image: field, for CAROUSEL, LIST
                 * fields: {
                      * name:{   column name with labelComplement for search
