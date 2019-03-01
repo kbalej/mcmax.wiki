@@ -15,6 +15,7 @@ x_o = {
           * ignoreMaster:,
           * userReservedUpdate:,
           * userReservedDelete:,
+          * createSEARCH:,
 * users: {
    * name: {
        * name: {
@@ -23,9 +24,11 @@ x_o = {
           * pwd:,
           * level:, architect, admin, superuser, user
           * db:,
+          * roles:,  eg admin, operator...
           * accessRights: {
               * name: {
                    * name:,    form
+                   * role:,    eg operator
                    * C: true/false
                    * R: true/false
                    * U: true/false
