@@ -1,10 +1,10 @@
 can be attached as a LIST method or as an EDIT field.
 
-Function called <module>_<buttonName>
+Function called module_functionName
 
 Module specific function loaded for module only, inserted in Scipt
 
-params: moduleName, moduleID, formName, formID, tableName,  tableID, Page, xElement, fieldName)
+params: moduleName, moduleID, formName, formID, tableName,  tableID, Page, xElement, fieldName
 
 Sql.js 
 	KB_xxx
