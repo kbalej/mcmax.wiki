@@ -1,6 +1,7 @@
 main parameters for app execution are stored in x_o 
 
 x_o = {
+* dbs: {moduleID:{name:""}} lookup module name per ID - for all modules in app
 * ID: "", 
 * name: "",   module, eg VS
 * roles:,  eg admin, operator… for access rights
