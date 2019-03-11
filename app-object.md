@@ -4,45 +4,11 @@ x_o = {
 * dbs: {moduleID:{name:""}} lookup module name per ID - for all modules in app
 * ID: "", 
 * name: "",   module, eg VS
-* roles:,  eg admin, operator… for access rights
-* diagrams: {
-   * name: {
-       * name:
-       * vforms: {
-          * name:,
-          * table:,
-          * orderBy:,
-          * createSEARCH:,
-          * detachSubLevel:,
-          * filterForm:, free text, sql where condition
-          * userOnly:,
-          * masterEmpty:,
-          * ignoreMaster:,
-          * userReservedUpdate:,
-          * userReservedDelete:,
-          * startupForm:,
-          * startWithSearch: true or false, init sets SEARCH, not LIST (by default)
-* users: {
-   * name: {
-       * name: {
-          * name:,
-          * un:,
-          * pwd:,
-          * level:, architect, admin, superuser, user
-          * db:,
-          * accessRights: {
-              * name: {
-                   * name:,    form
-                   * role:,    eg operator
-                   * C: true/false
-                   * R: true/false
-                   * U: true/false
-                   * D: true/false
 * forms: {
    * name: {
        * ID:,   in forms table
        * name:,
-       * parent:,       name
+       * parentID:,       
        * orderBy:,      sequence or any field /column in infoJSON
        * tablesID:,
        * tablesName:,
@@ -81,7 +47,7 @@ x_o = {
 * tables {
     * ID : {
         * name:,
-        * parent:,   free, unverified text, defined by table structure - parentID
+        * parentID:, 
         * orderBy:,
         * db,  = module name, defined by table structure - masterID = module ID
         * calcFormula,  for EDIT page - automatic calculation of calculated fields/columns
