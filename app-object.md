@@ -8,6 +8,7 @@ x_o = {
    * name: {
        * ID:,   in forms table
        * name:,
+       * description:,   menu display
        * parentID:,       
        * orderBy:,      sequence or any field /column in infoJSON
        * tablesID:,
