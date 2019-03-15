@@ -33,8 +33,9 @@ x_o = {
        *  pages: {
              * name: {
                 * name:,          type + description
-                * type:,          SEARCH, LIST, TREE, EDIT, VIEW
+                * type:,          SEARCH, LIST, EDIT, VIEW, TREE, MAP
                 * description:,
+                * inlineEDIT,  for LIST
                 * graph: true, button after + displayed, LIST
                 * image: field, for CAROUSEL, LIST
                 * copyTotal: from-field to-field, button after + displayed, LIST
