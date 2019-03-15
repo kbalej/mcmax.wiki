@@ -45,7 +45,7 @@ x_o = {
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
-                         * readonly:, 
+                         * readOnly:, 
                          * columnsID:,
                          * labelComplement:,    SEARCH
                          * comparisonType:,     SEARCH
