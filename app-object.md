@@ -4,6 +4,9 @@ x_o = {
 * dbs: {moduleID:{name:""}} lookup module name per ID - for all modules in app
 * ID: "", 
 * name: "",   module, eg VS
+* transportSchedular: true/false, 
+* projectSchedular: true/false, 
+* productionSchedular: true/false 
 * forms: {
    * name: {
        * ID:,   in forms table
