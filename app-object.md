@@ -53,9 +53,9 @@ x_o = {
 * tables {
     * ID : {
         * name:,
-        * parentID:, 
         * orderBy:,
-        * db,  = module name, defined by table structure - masterID = module ID
+        * parentID:, 
+        * modulesID, 
         * calcFormula,  for EDIT page - automatic calculation of calculated fields/columns
         * uniqueColumns, name(s) of columns to be unique, for validation
         * dbtc, date when db table created
