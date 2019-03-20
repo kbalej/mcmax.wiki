@@ -56,6 +56,7 @@ x_o = {
         * orderBy:,
         * parentID:, 
         * modulesID, 
+        * db, module name 
         * calcFormula,  for EDIT page - automatic calculation of calculated fields/columns
         * uniqueColumns, name(s) of columns to be unique, for validation
         * dbtc, date when db table created
