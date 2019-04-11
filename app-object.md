@@ -38,10 +38,11 @@ x_o = {
                 * name:,          type + description
                 * type:,          SEARCH, LIST, EDIT, VIEW, TREE, MAP
                 * description:,
-                * inlineEDIT,  for LIST
-                * graph: true, button after + displayed, LIST
+                * inlineEDIT,  true, for LIST
+                * graph: true, button after +, LIST
                 * image: field, for CAROUSEL, LIST
-                * copyTotal: from-field to-field, button after + displayed, LIST
+                * copyTotal: from-field to-field, button after +, LIST
+                * saveCode: true, button after +, TREE - for KB_functions
                 * fields: {
                      * name:{   column name with labelComplement for search
                          * name:, 
