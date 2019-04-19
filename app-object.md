@@ -55,7 +55,7 @@ x_o = {
     * ID : {
         * name:,
         * orderBy:,
-        * parentID:, 
+        * parentID:, 0, 1, n (for shared subtables)
         * masterID = modulesID, 
         * db, module name 
         * calcFormula,  for EDIT page - automatic calculation of calculated fields/columns
