@@ -33,6 +33,7 @@ x_o = {
        * fieldsCheckbox, auto
        * fieldsMap, auto
        * fieldsLookup, auto
+       * fieldsTotal, auto
        *  pages: {
              * name: {
                 * name:,          type + description
