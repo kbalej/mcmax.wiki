@@ -1,1 +1,1 @@
-mcmax Stick or any PC with windows or linux
+mcmax Stick or any PC with windows, mac OS or linux installed
